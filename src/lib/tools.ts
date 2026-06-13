@@ -65,7 +65,7 @@ export const TOOLS: Tool[] = [
     category: "image",
     icon: "🗜️",
     keywords: ["compress image", "image compressor", "reduce image size", "shrink photo"],
-    related: ["resize-image", "convert-image", "image-to-pdf"],
+    related: ["resize-image", "crop-image", "convert-image"],
     features: [
       "Live side-by-side quality preview before you download",
       "Adjustable quality slider with instant size estimate",
@@ -99,12 +99,29 @@ export const TOOLS: Tool[] = [
     category: "image",
     icon: "📐",
     keywords: ["resize image", "image resizer", "change image size", "scale photo"],
-    related: ["compress-image", "flip-rotate-image", "convert-image"],
+    related: ["crop-image", "compress-image", "convert-image"],
     features: [
       "Exact pixel dimensions or percentage scaling",
       "One-click presets: Instagram, YouTube thumbnail, Twitter/X header",
       "Aspect-ratio lock so photos never distort",
       "High-quality resampling for crisp results",
+    ],
+  },
+  {
+    slug: "crop-image",
+    name: "Crop Image",
+    shortName: "Crop",
+    description:
+      "Crop images visually with drag handles and aspect-ratio presets for Instagram, stories, 16:9 and more. Precise, instant and 100% private.",
+    category: "image",
+    icon: "✂️",
+    keywords: ["crop image", "image cropper", "crop photo online", "cut image", "crop picture"],
+    related: ["resize-image", "compress-image", "flip-rotate-image"],
+    features: [
+      "Visual drag-to-crop with resizable corner handles",
+      "Aspect-ratio presets: 1:1, 4:3, 16:9, 9:16 stories and free-form",
+      "Live pixel dimensions and full original-resolution output",
+      "Runs entirely in your browser — images never leave your device",
     ],
   },
   {

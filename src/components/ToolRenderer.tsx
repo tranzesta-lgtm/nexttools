@@ -13,6 +13,7 @@ const REGISTRY: Record<string, ComponentType> = {
   "compress-image": dynamic(() => import("./tools/CompressImage"), { ssr: false, loading }),
   "convert-image": dynamic(() => import("./tools/ConvertImage"), { ssr: false, loading }),
   "resize-image": dynamic(() => import("./tools/ResizeImage"), { ssr: false, loading }),
+  "crop-image": dynamic(() => import("./tools/CropImage"), { ssr: false, loading }),
   "remove-background": dynamic(() => import("./tools/RemoveBackground"), { ssr: false, loading }),
   "flip-rotate-image": dynamic(() => import("./tools/FlipRotateImage"), { ssr: false, loading }),
   "image-to-base64": dynamic(() => import("./tools/ImageToBase64"), { ssr: false, loading }),
