@@ -5,6 +5,26 @@ All work lands on the `dev` branch; `main` stays stable for production.
 
 ---
 
+## 2026-06-26 — Compress PDF
+
+**Researched:** Fresh survey of the leading PDF suites (Smallpdf, iLovePDF, Adobe Acrobat online). "Compress PDF" / "reduce PDF size" is one of the single highest-volume online-tool searches and is a headline tool on every major platform — Smallpdf offers Basic/Strong levels, iLovePDF "same quality, less size". NextTools already had 8 PDF tools (merge, split, rotate, delete, page numbers, watermark, image↔PDF) but **no compressor** — the biggest remaining gap in the PDF cluster.
+
+**Shipped:** New **Compress PDF** tool (`compress-pdf`).
+- Renders every page with pdf.js, re-encodes it as an optimized JPEG, then rebuilds a fresh PDF with pdf-lib at the original page dimensions (PDF points preserved, so physical size is unchanged).
+- Three compression levels mirroring the market leaders: *Less compression / best quality* (2× scale, q0.82), *Recommended / balanced* (1.5×, q0.65), *Strong / smallest* (1×, q0.5).
+- Live before/after size comparison with a "% smaller" stat; honest amber notice that pages become images (text no longer selectable) — ideal for scans and photo/graphic PDFs — plus graceful handling when an already-optimized PDF can't shrink.
+- White page matte so transparent regions don't render black; per-page canvas teardown to keep memory flat on large documents.
+- 100% client-side (pdfjs + pdf-lib already in the bundle — no new dependencies). Output named `*-compressed.pdf`.
+- Cross-linked: appears in merge / split / image-to-pdf "What's next?" lists and links out to merge / split / pdf-to-images.
+
+**Files:** `src/components/tools/CompressPdf.tsx` (new), registered in `ToolRenderer.tsx`, entry added to `src/lib/tools.ts`, related lists updated on merge-pdf / split-pdf / image-to-pdf.
+
+**Verification:** `npm run build` passes — 35 routes, `/compress-pdf` statically generated.
+
+**Tool count: 29** (was 28).
+
+---
+
 ## 2026-06-14 — Crop Image
 
 **Researched:** Surveyed flagship tools across ilovepdf, PDF24, Adobe Acrobat online, FreeConvert and Wondershare. "Crop" is a headline feature on every major platform and "crop image online" is a very high-volume search term. NextTools had compress/convert/resize/flip but **no crop** — the biggest gap in the image cluster.

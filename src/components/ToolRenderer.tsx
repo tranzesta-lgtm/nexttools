@@ -17,6 +17,7 @@ const REGISTRY: Record<string, ComponentType> = {
   "remove-background": dynamic(() => import("./tools/RemoveBackground"), { ssr: false, loading }),
   "flip-rotate-image": dynamic(() => import("./tools/FlipRotateImage"), { ssr: false, loading }),
   "image-to-base64": dynamic(() => import("./tools/ImageToBase64"), { ssr: false, loading }),
+  "compress-pdf": dynamic(() => import("./tools/CompressPdf"), { ssr: false, loading }),
   "merge-pdf": dynamic(() => import("./tools/MergePdf"), { ssr: false, loading }),
   "split-pdf": dynamic(() => import("./tools/SplitPdf"), { ssr: false, loading }),
   "rotate-pdf": dynamic(() => import("./tools/RotatePdf"), { ssr: false, loading }),

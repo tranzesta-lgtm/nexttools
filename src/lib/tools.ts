@@ -178,6 +178,23 @@ export const TOOLS: Tool[] = [
 
   // ─── PDF ─────────────────────────────────────────────────
   {
+    slug: "compress-pdf",
+    name: "Compress PDF",
+    shortName: "Compress",
+    description:
+      "Reduce PDF file size online for free. Pick a compression level and shrink heavy scans and photo PDFs in seconds — 100% private, no uploads.",
+    category: "pdf",
+    icon: "🗜️",
+    keywords: ["compress pdf", "reduce pdf size", "shrink pdf", "pdf compressor", "make pdf smaller"],
+    related: ["merge-pdf", "split-pdf", "pdf-to-images"],
+    features: [
+      "Three levels: best quality, balanced, or smallest file",
+      "Big savings on scanned, photo-heavy and graphic PDFs",
+      "Live before/after size comparison",
+      "Runs entirely in your browser — PDFs never leave your device",
+    ],
+  },
+  {
     slug: "merge-pdf",
     name: "Merge PDF",
     shortName: "Merge",
@@ -186,7 +203,7 @@ export const TOOLS: Tool[] = [
     category: "pdf",
     icon: "📚",
     keywords: ["merge pdf", "combine pdf", "join pdf", "pdf merger"],
-    related: ["split-pdf", "delete-pdf-pages", "add-page-numbers"],
+    related: ["split-pdf", "compress-pdf", "add-page-numbers"],
     features: [
       "Drag and drop to reorder files before merging",
       "No file size or page limits — it's your device doing the work",
@@ -203,7 +220,7 @@ export const TOOLS: Tool[] = [
     category: "pdf",
     icon: "✂️",
     keywords: ["split pdf", "extract pdf pages", "pdf splitter", "separate pdf pages"],
-    related: ["merge-pdf", "delete-pdf-pages", "pdf-to-images"],
+    related: ["merge-pdf", "compress-pdf", "pdf-to-images"],
     features: [
       "Flexible ranges: 1-3, 5, 8-10 — exactly the pages you want",
       "Split every page into its own file in one click",
@@ -288,7 +305,7 @@ export const TOOLS: Tool[] = [
     category: "pdf",
     icon: "🖼️",
     keywords: ["image to pdf", "jpg to pdf", "png to pdf", "photos to pdf"],
-    related: ["pdf-to-images", "merge-pdf", "compress-image"],
+    related: ["pdf-to-images", "compress-pdf", "compress-image"],
     features: [
       "Combine many images into one PDF",
       "Drag to reorder pages before converting",
