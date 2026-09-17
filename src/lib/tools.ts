@@ -178,6 +178,30 @@ export const TOOLS: Tool[] = [
 
   // ─── PDF ─────────────────────────────────────────────────
   {
+    slug: "sign-pdf",
+    name: "Sign PDF",
+    shortName: "Sign",
+    description:
+      "Add your signature to a PDF for free — draw it, type it or upload a photo, then drag it into place. No signup, no watermark, and your contract never leaves your device.",
+    category: "pdf",
+    icon: "🖋️",
+    keywords: [
+      "sign pdf",
+      "pdf signature",
+      "esign pdf",
+      "electronic signature",
+      "add signature to pdf",
+      "sign document online",
+    ],
+    related: ["watermark-pdf", "compress-pdf", "merge-pdf"],
+    features: [
+      "Three ways to sign: draw by hand, type your name, or upload a photo of your signature",
+      "Drag and resize the signature anywhere on any page — sign as many spots as you need",
+      "Scanned signatures get their white paper background removed automatically",
+      "Genuinely private: contracts and signatures are processed on your device, never uploaded",
+    ],
+  },
+  {
     slug: "compress-pdf",
     name: "Compress PDF",
     shortName: "Compress",
@@ -203,7 +227,7 @@ export const TOOLS: Tool[] = [
     category: "pdf",
     icon: "📚",
     keywords: ["merge pdf", "combine pdf", "join pdf", "pdf merger"],
-    related: ["split-pdf", "compress-pdf", "add-page-numbers"],
+    related: ["split-pdf", "compress-pdf", "sign-pdf"],
     features: [
       "Drag and drop to reorder files before merging",
       "No file size or page limits — it's your device doing the work",
@@ -271,7 +295,7 @@ export const TOOLS: Tool[] = [
     category: "pdf",
     icon: "🔢",
     keywords: ["add page numbers to pdf", "pdf page numbers", "number pdf pages"],
-    related: ["watermark-pdf", "merge-pdf", "rotate-pdf"],
+    related: ["sign-pdf", "watermark-pdf", "merge-pdf"],
     features: [
       "Six positions: top/bottom × left/center/right",
       "Formats: 1, Page 1, or Page 1 of N",
@@ -288,7 +312,7 @@ export const TOOLS: Tool[] = [
     category: "pdf",
     icon: "💧",
     keywords: ["watermark pdf", "add watermark to pdf", "pdf watermark"],
-    related: ["add-page-numbers", "merge-pdf", "split-pdf"],
+    related: ["sign-pdf", "add-page-numbers", "merge-pdf"],
     features: [
       "Diagonal, centered or tiled watermark styles",
       "Full control of opacity, size and color",
